@@ -1,0 +1,54 @@
+
+{| class="wikitable"
+! colspan="2"|Flu vaccine facts
+|-
+! What is this vaccine for?
+! To reduce the chance of having a influenza and working days lost.
+|-
+| Who might consider taking it?
+| ...
+|-
+| Who should NOT take it?
+| ...
+|-
+| Recommended testing
+| The American College of Physicians...
+|-
+| Other things to consider doing
+| ...
+|}
+
+{| class="wikitable"
+! colspan="3"|Flu vaccine studies findings box<br>(In two studies of side effects in the elderly(2), 2142 adults were given the flu shot or placebo. Here’s what happened.)
+|-
+! What difference did the flu shot make?
+! Men who received the test
+! Men who did not receive the test
+|-
+| Did the test help?
+| ...
+| ...
+|-
+| Did the test lead to harm?
+| ...
+| ...
+|-
+| Other things to consider doing
+| ...
+| ...
+|}
+
+
+How long has the flu shot been in use? Since World War II.
+
+==References==
+# Effectiveness: Jefferson et al. Vaccines for preventing influenza in healthy adults. Cochrane Database Syst Rev. 2010. PMID: [http://pubmed.gov/20614424 20614424].
+# Govaert TM, Dinant GJ, Aretz K, Masurel N, Sprenger MJ, Knottnerus JA. Adverse reactions to influenza vaccine in elderly people: randomised double blind placebo controlled trial. BMJ. 1993. PMID: [http://pubmed.gov/8241913 8241913]; PMCID: [http://pubmedcentral.gov/PMC1679213 PMC1679213]
+# Margolis KL, Nichol KL, Poland GA, Pluhar RE. Frequency of adverse reactions to influenza vaccine in the elderly. A randomized, placebo-controlled trial. JAMA. 1990. PMID [http://pubmed.gov/2200894 2200894]
+
+==Credit==
+# Design from http://www.vaoutcomes.org/papers/LUNESTA_box.pdf
+# 1: Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371].
+
+
+
