@@ -47,8 +47,8 @@ How long has the flu shot been in use? Since World War II.
 # Margolis KL, Nichol KL, Poland GA, Pluhar RE. Frequency of adverse reactions to influenza vaccine in the elderly. A randomized, placebo-controlled trial. JAMA. 1990. PMID [http://pubmed.gov/2200894 2200894]
 
 ==Credit==
-# Design from http://www.vaoutcomes.org/papers/LUNESTA_box.pdf
-# 1: Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371].
+# Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
+# Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371].
 
 
 
