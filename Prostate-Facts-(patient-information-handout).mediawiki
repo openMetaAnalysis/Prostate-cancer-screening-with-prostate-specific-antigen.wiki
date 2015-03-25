@@ -3,7 +3,7 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-! To detect low-risk of "indolent" prostate cancer cases.
+! To detect low-risk or "indolent" prostate cancer cases.
 |-
 | Who might consider taking it?
 | ...
