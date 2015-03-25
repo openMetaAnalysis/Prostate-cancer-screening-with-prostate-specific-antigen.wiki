@@ -2,7 +2,7 @@
 {| class="wikitable"
 ! colspan="2"|PSA screening facts
 |-
-! What is this vaccine for?
+! What is this screening for?
 ! To reduce the chance of having a influenza and working days lost.
 |-
 | Who might consider taking it?
