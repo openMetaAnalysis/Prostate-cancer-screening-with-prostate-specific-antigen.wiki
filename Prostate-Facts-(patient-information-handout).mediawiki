@@ -3,7 +3,7 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-! To detect low-risk or "indolent" prostate cancer cases
+! Find aggressive prostate cancer early and cure it before it spreads beyond the prostate
 |-
 | Who might consider taking it?
 | Men aged 55 to 69 years
@@ -12,9 +12,12 @@
 | Men older than 70 years or with life expectancy of less than 10 years
 |-
 | Recommended testing
-| The American College of Physicians...
+| The American College of Physicians
 |-
 | Other things to consider doing
+•	If you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you. 
+•	If you are confident that you would only accept treatment for aggressive cancer and would not be unduly worried about living with a diagnosis of low-risk disease, you are probably a good candidate for screening.
+
 | ...
 |}
 
