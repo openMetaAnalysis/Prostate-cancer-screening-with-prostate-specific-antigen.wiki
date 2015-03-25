@@ -1,6 +1,6 @@
 
 {| class="wikitable"
-! colspan="2"|Flu vaccine facts
+! colspan="2"|PSA screening facts
 |-
 ! What is this vaccine for?
 ! To reduce the chance of having a influenza and working days lost.
