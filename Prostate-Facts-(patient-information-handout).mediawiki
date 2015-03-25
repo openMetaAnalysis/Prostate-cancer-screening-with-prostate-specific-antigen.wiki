@@ -16,7 +16,8 @@
 |-
 | Other things to consider doing
 | •	If you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you. 
-•	If you are confident that you would only accept treatment for aggressive cancer and would not be unduly worried about living with a diagnosis of low-risk disease, you are probably a good candidate for screening.
+•	
+If you are confident that you would only accept treatment for aggressive cancer and would not be unduly worried about living with a diagnosis of low-risk disease, you are probably a good candidate for screening.
 |}
 
 {| class="wikitable"
