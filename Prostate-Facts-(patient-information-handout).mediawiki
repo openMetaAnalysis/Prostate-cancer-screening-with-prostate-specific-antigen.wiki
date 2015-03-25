@@ -3,7 +3,7 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-! To reduce the chance of having a influenza and working days lost.
+! To detect low-risk of "indolent" prostate cancer cases.
 |-
 | Who might consider taking it?
 | ...
