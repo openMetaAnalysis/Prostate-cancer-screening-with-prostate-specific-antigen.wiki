@@ -3,13 +3,13 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-! To detect low-risk or "indolent" prostate cancer cases.
+! To detect low-risk or "indolent" prostate cancer cases
 |-
 | Who might consider taking it?
-| ...
+| Men aged 55 to 69 years
 |-
 | Who should NOT take it?
-| ...
+| Men older than 70 years or with life expectancy of less than 10 years
 |-
 | Recommended testing
 | The American College of Physicians...
