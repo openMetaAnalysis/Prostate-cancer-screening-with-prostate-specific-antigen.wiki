@@ -45,7 +45,6 @@ How long has the PSA test been in use? Since 1987
 ==References==
 # Qaseem A, Barry MJ, Denberg TD, Owens DK, Shekelle P. Screening for prostate cancer: a guidance statement from the Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med. 2013. PMID: 23567643.
 # Vickers AJ, Edwards K, Cooperberg MR, Mushlin AI. A simple schema for informed decision making about prostate cancer screening. Ann Intern Med. 2014. PMID: 25222389.
-# Margolis KL, Nichol KL, Poland GA, Pluhar RE. Frequency of adverse reactions to influenza vaccine in the elderly. A randomized, placebo-controlled trial. JAMA. 1990. PMID [http://pubmed.gov/2200894 2200894]
 
 ==Credit==
 # Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
