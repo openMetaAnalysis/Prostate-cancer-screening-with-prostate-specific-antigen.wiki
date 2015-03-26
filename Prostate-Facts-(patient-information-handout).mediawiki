@@ -19,7 +19,7 @@
 |}
 
 {| class="wikitable"
-! colspan="3"|Flu vaccine studies findings box<br>(In two studies of side effects in the elderly(2), 2142 adults were given the flu shot or placebo. Here’s what happened.)
+! colspan="3"|PSA test studies findings box<br>
 |-
 ! What difference did the flu shot make?
 ! Men who received the test
