@@ -27,7 +27,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 ! Men who did not receive the test
 |-
 | Did the test help?
-| ...
+| Reduction in mortality
 | ...
 |-
 | Did the test lead to harm?
