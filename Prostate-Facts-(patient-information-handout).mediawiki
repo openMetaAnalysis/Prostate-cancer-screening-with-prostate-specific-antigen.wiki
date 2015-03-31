@@ -28,14 +28,14 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 |-
 | Did the test help?
 | Reduction in mortality (Preventing 1 death in 1000 screened after 11 years)
-| ...
+| Less side effects, anxiety associated with biopsy and treatment
 |-
 | Did the test lead to harm?
 | Side effects of biopsy (Impotence, Pain, Infection).Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)
-| ...
+| Higher chance of getting cancer in an advanced stage
 |-
 | Other things to consider doing
-| ...
+| Active surveillance in case of low grade cancers
 | ...
 |}
 
