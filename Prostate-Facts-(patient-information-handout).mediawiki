@@ -10,45 +10,40 @@
 Earlier age in men who are at increased risk for prostate cancer (African American race and a first-degree relative diagnosed with prostate cancer)
 |-
 | Who should NOT take it?
-| Men older than 70 years or with life expectancy of less than 10 years
+| Men older than 70 years or with life expectancy of less than 10 years. Also, if you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you.
 |-
-| Recommended testing
-| The American College of Physicians
+| Who recommends testing
+| The American College of Physicians (see reference 1) <i>Should we mention USPSTF saying no?</i>
 |-
 | Other things to consider doing
-|  If you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you.    If you are confident that you would only accept treatment for aggressive cancer and would not be unduly worried about living with a diagnosis of low-risk disease, you are probably a good candidate for screening.
+|  Screen, but do not treat a cancer that is found but does not have signs of aggression.
 |}
 
 {| class="wikitable"
-! colspan="3"|PSA test studies findings box<br>
+! colspan="3"|PSA test studies findings box (see reference 2)<br>
 |-
-! What difference did the flu shot make?
+! What difference did the test make?
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| Did the test help?
-| Reduction in mortality (Preventing 1 death in 1000 screened after 11 years)
-| Less side effects, anxiety associated with biopsy
+| <b>Did the test help?</b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years)
+| align="center"|0.3%
+| align="center"|0.4%
 |-
-| Did the test lead to harm?
-| Side effects of biopsy (Impotence, Pain, Infection).Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)
-| Higher chance of getting cancer in an advanced stage
-|-
-| Other things to consider doing
-| Active surveillance in case of low grade cancers
-| Ask about Pros and Cons of PSA screening
+| <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
+| align="center"|<br/><br/><br/>x%<br/><br/>x%
+| align="center"|<br/><br/><br/>x%<br/><br/>x%
 |}
-
 
 How long has the PSA test been in use? Since 1987
 
 ==References==
-# Qaseem A, Barry MJ, Denberg TD, Owens DK, Shekelle P. Screening for prostate cancer: a guidance statement from the Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med. 2013. PMID: 23567643.
-# Vickers AJ, Edwards K, Cooperberg MR, Mushlin AI. A simple schema for informed decision making about prostate cancer screening. Ann Intern Med. 2014. PMID: 25222389.
+# Qaseem A, Barry MJ, Denberg TD, Owens DK, Shekelle P. Screening for prostate cancer: a guidance statement from the Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med. 2013. PMID: [http://pubmed.gov/23567643 23567643].
+# Schröder FH, Hugosson J, Roobol MJ, et al; ERSPC Investigators. Screening and prostate-cancer mortality in a randomized European study. N Engl J Med. 2009 Mar 26;360(13):1320-8. doi: 10.1056/NEJMoa0810084. PMID: [http://pubmed.gov/19297566 19297566]
+# Vickers AJ, Edwards K, Cooperberg MR, Mushlin AI. A simple schema for informed decision making about prostate cancer screening. Ann Intern Med. 2014. PMID: [http://pubmed.gov/25222389 25222389].
 
 ==Credit==
-# Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
-# Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371].
+# Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371]. Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
 
 
 
