@@ -27,8 +27,8 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 ! Men who did not receive the test
 |-
 | <b>Did the test help?</b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years)
-| align="center"|0.3%
-| align="center"|0.4%
+| align="center"|<b>0.3%</b>
+| align="center"|<b>0.4%</b>
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
 | align="center"|<br/><br/><br/>x%<br/><br/>x%
