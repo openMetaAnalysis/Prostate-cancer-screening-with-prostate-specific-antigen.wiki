@@ -20,7 +20,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 |}
 
 {| class="wikitable"
-! colspan="3"|PSA test studies findings box (see reference 3)<br>
+! colspan="3"|PSA test studies findings box (see reference 2 and 3)<br>
 |-
 ! What difference did the test make?
 ! Men who received the test
@@ -31,8 +31,8 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 | align="center"|<b>0.4%</b>
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
-| align="center"|<br/><br/><br/>x%<br/><br/>x%
-| align="center"|<br/><br/><br/>x%<br/><br/>x%
+| align="center"|<br/><br/><br/>100-120 in 1000<br/><br/>NA
+| align="center"|<br/><br/><br/>18 in 1000<br/><br/>NA
 |}
 
 How long has the PSA test been in use? Since 1987
