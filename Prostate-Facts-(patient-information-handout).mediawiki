@@ -26,14 +26,14 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| <b>Did the test help?</b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years in ERSPC, see reference 3)
+| <b>Did the test help?</b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years in ERSPC trial, see reference 3)
 | align="center"|<b>0.3%</b>
 | align="center"|<b>0.4%</b>
 |-
 |-
-| <b></b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years in ERSPC, see reference 3)
-| align="center"|<b>0.3%</b>
-| align="center"|<b>0.4%</b>
+| <b></b><br/>Less men died of prostate cancer in Göteborg trial, see reference 4)
+| align="center"|<b>0.5%</b>
+| align="center"|<b>0.9%</b>
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
 | align="center"|<br/><br/><br/>100-120 in 1000<br/><br/>18 in 1000
@@ -50,5 +50,4 @@ How long has the PSA test been in use? Since 1987
 
 ==Credit==
 # Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371]. Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
-
 
