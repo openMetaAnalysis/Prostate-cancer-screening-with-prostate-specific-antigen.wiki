@@ -20,7 +20,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 |}
 
 {| class="wikitable"
-! colspan="3"|PSA test studies findings box (see reference 2)<br>
+! colspan="3"|PSA test studies findings box (see reference 3)<br>
 |-
 ! What difference did the test make?
 ! Men who received the test
