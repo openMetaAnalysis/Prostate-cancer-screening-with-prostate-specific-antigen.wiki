@@ -26,12 +26,12 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| <b>Did the test help?</b><br/>Less men died of prostate cancer (Prevented 1 death in 1000 men screened for 9 years in ERSPC trial, see reference 3)
+| <b>Did the test help?</b><br/>Less men died of prostate cancer in ERSPC trial (Prevented 1 death in 1000 men screened for 9 years, see reference 3)
 | align="center"|<b>0.3%</b>
 | align="center"|<b>0.4%</b>
 |-
 |-
-| <b></b><br/>Less men died of prostate cancer in Göteborg trial, see reference 4)
+| <b></b><br/>Less men died of prostate cancer in Göteborg trial (Prevented 1 death in 293 men screened for 14 years, see reference 4)
 | align="center"|<b>0.5%</b>
 | align="center"|<b>0.9%</b>
 |-
