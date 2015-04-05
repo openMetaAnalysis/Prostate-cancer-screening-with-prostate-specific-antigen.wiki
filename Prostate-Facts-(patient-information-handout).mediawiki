@@ -13,8 +13,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 | Men older than 70 years or with life expectancy of less than 10 years. Also, if you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you.
 |-
 | Who recommends testing
-| The American College of Physicians (see reference 1)
-<i>Should we mention USPSTF saying no?</i>
+| The American College of Physicians (see reference 1). The USPSTF does not recommend screening
 |-
 | Other things to consider doing
 |  Screen, but do not treat a cancer that is found but does not have signs of aggression.
