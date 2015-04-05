@@ -20,7 +20,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 |}
 
 {| class="wikitable"
-! colspan="3"|PSA test studies findings box (see reference 2 and 3)<br>
+! colspan="3"|PSA test studies findings box (see reference 2, 3 and 4)<br>
 |-
 ! What difference did the test make?
 ! Men who received the test
@@ -44,10 +44,10 @@ How long has the PSA test been in use? Since 1987
 
 ==References==
 # Qaseem A, Barry MJ, Denberg TD, Owens DK, Shekelle P. Screening for prostate cancer: a guidance statement from the Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med. 2013. PMID: [http://pubmed.gov/23567643 23567643].
-# Moyer VA et al. Screening for prostate cancer: U.S. Preventive Services Task Force recommendation statement. Ann Intern Med. 2012 Jul 17;152(12):120-34. doi: 10.7326/0003-4819-157-2-201207170-00459. PMID:[http://pubmed.gov/22801674 22801674]
+# Moyer VA et al. Screening for prostate cancer: U.S. Preventive Services Task Force recommendation statement. Ann Intern Med. 2012 Jul 17;152(12):120-34. doi: 10.7326/0003-4819-157-2-201207170-00459. PMID:[http://pubmed.gov/22801674 22801674].
 # Schröder FH, Hugosson J, Roobol MJ, et al; ERSPC Investigators. Screening and prostate-cancer mortality in a randomized European study. N Engl J Med. 2009 Mar 26;360(13):1320-8. doi: 10.1056/NEJMoa0810084. PMID: [http://pubmed.gov/19297566 19297566].
+# Hugosson J, et al; Mortality results from the Göteborg randomised population-based prostate-cancer screening trial.Lancet Oncol. 2010 Aug;11(8):725-32. doi: 10.1016/S1470-2045(10)70146-7. PMID: [http://pubmed.gov/20598634 20598634].
 # Vickers AJ, Edwards K, Cooperberg MR, Mushlin AI. A simple schema for informed decision making about prostate cancer screening. Ann Intern Med. 2014. PMID: [http://pubmed.gov/25222389 25222389].
 
 ==Credit==
 # Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371]. Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
-
