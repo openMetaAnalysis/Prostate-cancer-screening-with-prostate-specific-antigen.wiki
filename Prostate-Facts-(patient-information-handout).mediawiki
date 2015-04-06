@@ -26,8 +26,8 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years (reference 3)<br/>According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years (reference 4):
-| align="center"|<b>0.3%<br/>0.5%</b>
+| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>&bull; According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years (reference 3)<br/>&bull; According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years (reference 4):
+| align="center"|<br/><br/><br/><b>0.3%<br/>0.5%</b><br/><br/>
 | align="center"|<b>0.4%<br/>0.9%</b>
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
