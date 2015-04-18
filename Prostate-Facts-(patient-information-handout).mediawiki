@@ -32,7 +32,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
 | align="center"|<br/><br/><br/><b>1.1%<br/><br/>0.18%</b><br/><br/>
-| align="center"|<br/><br/><br/>None<br/><br/>None
+| align="center"|<br/><br/><br/><b>None<br/><br/>None</b><br/><br/>
 |}
 
 How long has the PSA test been in use? Since 1990
