@@ -31,7 +31,7 @@ Earlier age in men who are at increased risk for prostate cancer (African Americ
 | align="center"|<br/><br/><br/><b>0.4%<br/><br/>0.9%</b><br/><br/>
 |-
 | <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull;  Impotence, Pain, Infection<br/>If you have surgery:<br/>&bull; Incontinence (loss of urine)
-| align="center"|<br/><br/><br/>1.1%<br/><br/>0.18%</b>
+| align="center"|<br/><br/><br/><b>1.1%<br/><br/><b>0.18%
 | align="center"|<br/><br/><br/>None<br/><br/>None
 |}
 
