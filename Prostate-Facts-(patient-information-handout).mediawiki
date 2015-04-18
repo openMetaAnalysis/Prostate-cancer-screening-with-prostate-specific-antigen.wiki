@@ -5,7 +5,7 @@
 ! What is this screening for?
 ! Find aggressive prostate cancer early and cure it before it spreads beyond the prostate gland
 |-
-| Who should consider screening?
+! Who should consider screening?
 | Men aged 50 to 69 years.
 Earlier age in men who are at increased risk for prostate cancer (African American race and a first-degree relative diagnosed with prostate cancer)
 |-
