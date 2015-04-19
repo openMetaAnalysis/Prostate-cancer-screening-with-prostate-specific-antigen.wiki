@@ -3,7 +3,7 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-| Find aggressive prostate cancer early and cure it before it spreads beyond the prostate gland
+| Find prostate cancer before it spreads beyond the prostate
 |-
 ! Who should consider screening?
 | Men aged 50 to 69 years.
