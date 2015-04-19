@@ -16,7 +16,7 @@ Earlier (45 years) in men who are at increased risk for prostate cancer (African
 | The American College of Physicians recommends screening (see reference 1). The USPSTF does not recommend screening (see reference 2)
 |-
 ! Other things to consider doing
-|  Screen, but do not treat a cancer that is found but does not have signs of aggression.
+| Do not treat a cancer that is found but does not have signs of aggression.
 |}
 
 {| class="wikitable"
