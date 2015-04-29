@@ -10,7 +10,7 @@
 Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African American race and a first-degree relative diagnosed with prostate cancer before age of 65)
 |-
 ! Who should NOT take the test?
-| Men 70 years or older with a life expectancy of less than 10 years. 
+| Men 70 years or older and men with a life expectancy of less than 10 years. 
 |-
 ! Who recommends testing?
 | The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (see references 1,6-7). The USPSTF does not recommend screening (see reference 2)
