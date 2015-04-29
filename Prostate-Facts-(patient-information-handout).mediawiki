@@ -3,20 +3,20 @@
 ! colspan="2"|PSA screening facts
 |-
 ! What is this screening for?
-| Find prostate cancer at early stage and before it spreads beyond the prostate
+| Find prostate cancer at an early, potentially curable stage before it has spread beyond the prostate.
 |-
 ! Who should consider screening?
-| Men aged 50 to 69 years
-Earlier (45 years) in men who are at increased risk for prostate cancer (African American race and a first-degree relative diagnosed with prostate cancer)
+| Men aged 50 to 69 years.
+Earlier (ages 40-45 years) in men who are at increased risk for prostate cancer (African American race and a first-degree relative diagnosed with prostate cancer)
 |-
 ! Who should NOT take the test?
-| Men older than 70 years or with life expectancy of less than 10 years. Also, if you are concerned that you would be uncomfortable knowing that you have cancer and not treating it, screening may not be for you
+| Men 70 years or older with a life expectancy of less than 10 years. 
 |-
 ! Who recommends testing?
-| The American College of Physicians recommends screening (see reference 1). The USPSTF does not recommend screening (see reference 2)
+| The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (see references 1,6-7). The USPSTF does not recommend screening (see reference 2)
 |-
 ! Other things to consider doing
-| Do not treat a cancer that is found but does not have signs of aggression
+| Decision for not screening would also be based on wanting to avoid treatment complications—would lead with this over thoughts about not treating.  Not treating gets complicated because it encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).  Other issues for not wanting screening are concerns over inaccuracy and overdiagnosis.
 |}
 
 {| class="wikitable"
@@ -43,6 +43,7 @@ How long has the PSA test been in use? Since 1990
 # Schröder FH, Hugosson J, Roobol MJ, et al; ERSPC Investigators. Screening and prostate-cancer mortality in a randomized European study. N Engl J Med. 2009 Mar 26;360(13):1320-8. doi: 10.1056/NEJMoa0810084. PMID: [http://pubmed.gov/19297566 19297566].
 # Hugosson J, et al; Mortality results from the Göteborg randomised population-based prostate-cancer screening trial.Lancet Oncol. 2010 Aug;11(8):725-32. doi: 10.1016/S1470-2045(10)70146-7. PMID: [http://pubmed.gov/20598634 20598634].
 # Vickers AJ, Edwards K, Cooperberg MR, Mushlin AI. A simple schema for informed decision making about prostate cancer screening. Ann Intern Med. 2014. PMID: [http://pubmed.gov/25222389 25222389].
-
+# Carter HB, Albertsen PC, Barry MJ et al. Early detection of prostate cancer: AUA Guideline. J Urol. 2013. PMID: [http://pubmed.gov/23659877 23659877].
+# Wolf AM, et al. American Cancer Society Prostate Cancer Advisory Committee. American Cancer Society guideline for the early detection of prostate cancer. CA Cancer J Clin. 2010 PMID: [http://pubmed.gov/20200110 20200110].
 ==Credit==
 # Schwartz LM, Woloshin S, Welch HG. Using a drug facts box to communicate drug benefits and harms: two randomized trials. Ann Intern Med. 2009 PMID: [http://pubmed.gov/19221371 19221371]. Design from [http://www.vaoutcomes.org/papers/LUNESTA_box.pdf http://www.vaoutcomes.org/papers/LUNESTA_box.pdf]
