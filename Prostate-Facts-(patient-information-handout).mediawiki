@@ -26,7 +26,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>&bull; According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years <b>(reference 3)<br/>&bull; According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years <b>(reference 4)
+| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>&bull; According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years <b>(reference 3)</b><br/>&bull; According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years <b>(reference 4)</b>
 | align="center"|<br/><br/><br/><b>0.3%<br/><br/>0.5%</b><br/><br/>
 | align="center"|<br/><br/><br/><b>0.4%<br/><br/>0.9%</b><br/><br/>
 |-
