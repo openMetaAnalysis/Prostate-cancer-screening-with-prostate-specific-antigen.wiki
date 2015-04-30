@@ -16,7 +16,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 | The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (see references 1,6-7). The USPSTF does not recommend screening (see reference 2)
 |-
 ! Other things to consider doing
-| Decision for not screening would also be based on wanting to avoid treatment complications. Not treating gets complicated because it encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).  Other issues for not wanting screening are concerns of over-diagnosis(Detection of cancer that is not destined to cause mortality and morbidity).
+| Decision for not screening would be based on wanting to avoid treatment complications and over-diagnosis(Detection of cancer that is not destined to cause mortality and morbidity).Not treating encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).
 |}
 
 {| class="wikitable"
