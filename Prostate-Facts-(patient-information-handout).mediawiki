@@ -16,7 +16,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 | The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (see references 1,6-7). The USPSTF does not recommend screening (see reference 2)
 |-
 ! Other things to consider doing
-| Decision for not screening would also be based on wanting to avoid treatment complications. Not treating gets complicated because it encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).  Other issues for not wanting screening are concerns over inaccuracy and overdiagnosis.
+| Decision for not screening would also be based on wanting to avoid treatment complications. Not treating gets complicated because it encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).  Other issues for not wanting screening are concerns of over-diagnosis(Detection of cancer that is not destined to cause mortality and morbidity).
 |}
 
 {| class="wikitable"
@@ -30,7 +30,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 | align="center"|<br/><br/><br/><b>0.3%<br/><br/>0.5%</b><br/><br/>
 | align="center"|<br/><br/><br/><b>0.4%<br/><br/>0.9%</b><br/><br/>
 |-
-| <b>Did the test cause harm?</b><br/>Over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity)<br/>If you have a biopsy:<br/>&bull; Pain, bleeding, Fever, Infection<br/>If you have treatment:<br/>&bull; Incontinence (loss of urinary control)<br/>&bull; Impotence (erectile dysfunction)
+| <b>Did the test cause harm?</b><br/>Over-diagnosis<br/>If you have a biopsy:<br/>&bull; Pain, bleeding, Fever, Infection<br/>If you have treatment:<br/>&bull; Incontinence (loss of urinary control)<br/>&bull; Impotence (erectile dysfunction)
 | align="center"|<br/><br/><b>11%<br/><br/><b>11%<br/><br/>2%</b><br/>3%</b><br/>
 | align="center"|<br/><br/><b>0%<br/><br/><b>0%<br/><br/>0%</b><br/>0%</b><br/>
 |}
