@@ -13,7 +13,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 | Men 70 years or older and men with a life expectancy of less than 10 years. 
 |-
 ! Who recommends testing?
-| The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (see references 1,6-7). The USPSTF does not recommend screening (see reference 2)
+| The American College of Physicians, The American Urological Association and The American Cancer Society support offering to discuss screening (references 1,6-7). The United States Preventive Services Task Force does not recommend screening (reference 2)
 |-
 ! Other things to consider doing
 | Decision for not screening would be based on wanting to avoid treatment complications and over-diagnosis (Detection of cancer that is not destined to cause mortality and morbidity). Not treating encompasses never attempting cure (watchful waiting) and active surveillance (monitoring with an option to eventually treat).
