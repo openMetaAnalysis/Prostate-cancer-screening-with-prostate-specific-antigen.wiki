@@ -30,7 +30,7 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 | align="center"|<br/><br/><br/><b>0.3%<br/><br/>0.5%</b><br/><br/>
 | align="center"|<br/><br/><br/><b>0.4%<br/><br/>0.9%</b><br/><br/>
 |-
-| <b>Did the test cause harm?</b><br/>Over-diagnosis<br/>If you have a biopsy:<br/>&bull; Pain, bleeding, Fever, Infection<br/>If you have treatment:<br/>&bull; Incontinence (loss of urinary control)<br/>&bull; Impotence (erectile dysfunction)
+| <b>Did the test cause harm?</b><br/><br/>Over-diagnosis:<br/>If you have a biopsy:<br/>&bull; Pain, bleeding, Fever, Infection<br/>If you have treatment:<br/>&bull; Incontinence (loss of urinary control)<br/>&bull; Impotence (erectile dysfunction)
 | align="center"|<br/><br/><b>11%<br/><br/><b>11%<br/><br/>2%</b><br/>3%</b><br/>
 | align="center"|<br/><br/><b>0%<br/><br/><b>0%<br/><br/>0%</b><br/>0%</b><br/>
 |}
