@@ -26,11 +26,11 @@ Earlier (ages 40-45 years) in men at increased risk for prostate cancer (African
 ! Men who received the test
 ! Men who did not receive the test
 |-
-| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>&bull; According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years (reference 4)<br/>&bull; According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years (reference 5)
+| <b>Did the test help?</b><br/>Less men died of prostate cancer; however studies disagree on how many less men.<br/>&bull; According to the ERSPC trial, 1 death was prevented among 1000 men screened for 9 years (reference 5)<br/>&bull; According to the Göteborg trial, 1 death was prevented among 300 men screened for 14 years (reference 6)
 | align="center"|<br/><br/><br/><b>0.3%<br/><br/>0.5%</b><br/><br/>
 | align="center"|<br/><br/><br/><b>0.4%<br/><br/>0.9%</b><br/><br/>
 |-
-| <b>Did the test cause harm? (reference 6)</b><br/>Over-diagnosis (detection of cancer that does not cause harm):<br/><br/>If you have a biopsy:<br/>&bull; Pain, bleeding, fever, infection<br/>If you have treatment:<br/>&bull; Incontinence (Loss of urinary control)<br/>&bull; Impotence (Erectile dysfunction)
+| <b>Did the test cause harm? (reference 7)</b><br/>Over-diagnosis (detection of cancer that does not cause harm):<br/><br/>If you have a biopsy:<br/>&bull; Pain, bleeding, fever, infection<br/>If you have treatment:<br/>&bull; Incontinence (Loss of urinary control)<br/>&bull; Impotence (Erectile dysfunction)
 | align="center"|<br/><b>11%<br/><br/><br/><b>11%<br/><br/>2%</b><br/>3%</b><br/>
 | align="center"|<br/><b>0%<br/><br/><br/><b>0%<br/><br/>0%</b><br/>0%</b><br/>
 |}
